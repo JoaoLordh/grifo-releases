@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "grifo@joaolordh.github": {
+      "updates": [
+        {
+          "version": "3.9.24",
+          "update_link": "https://raw.githubusercontent.com/JoaoLordh/grifo-releases/main/v3.9.24/grifo.xpi",
+          "update_hash": "sha512:513edd3d15efa47309ef8e9171f57a710c701ff23ecd03c3e7e6c8453d9572c9672541bd8baabcaf405f949c313cb08dddc2d4aa4624c9bb99768767f4d52dec",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "6.999",
+              "strict_max_version": "9999.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -3,9 +3,9 @@
     "grifo@joaolordh.github": {
       "updates": [
         {
-          "version": "3.9.27",
-          "update_link": "https://raw.githubusercontent.com/JoaoLordh/grifo-releases/main/v3.9.27/grifo.xpi",
-          "update_hash": "sha512:a8f837e09f1f5604bca4bbc2def5c62c2196c24a0f4fd3d18189a7449709d013574d3c07659356cbaf6ff819e435eeaee7835ce4f2c2c91b25e3aa697841dd80",
+          "version": "3.9.28",
+          "update_link": "https://raw.githubusercontent.com/JoaoLordh/grifo-releases/main/v3.9.28/grifo.xpi",
+          "update_hash": "sha512:ccb208120c99379a6f6b315674ff20ccbfb8c6baa3e64f991b1710b9f55979120854dcf05ebd3edfdcfc97fc35c7d070436427b56c30870abd7d0154df5249d2",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
